@@ -16,7 +16,7 @@ This is a **work in progress** JavaScript port of the popular 1991 PC game [SkiF
 * **MOBILE SUPPORT** - This is cool - try loading the [**the demo page**](http://basicallydan.github.io/skifree.js) on a mobile device and then use your finger to direct the skier around the piste. Also try double-tap ;)
 * Rainbow jump platforms & jumping - though a couple of improvements could be made
 * LocalStorage high-score (thanks, [@ddoolin](https://github.com/ddoolin)!)
-* Custom-sized Hitboxe
+* Custom-sized Hitboxes
 * Big trees & crashing into them both whilst skiing and jumping
 
 ## So, what's left to do?
